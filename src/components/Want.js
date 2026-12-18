@@ -32,7 +32,7 @@ const Want = () => {
                             </div>
                         </div>
                         <div className="lg:w-1/2 flex flex-row lg:mx-4 items-center">
-                            <div className="w-full"><iframe width="100%" height="300" frameBorder="0" scrolling="no" marginHeight="0" marginWidth="0" src="https://maps.google.com/maps?width=100%25&amp;height=300&amp;hl=en&amp;q=Portugal%201221%20Santaigo+(Envases%20MP)&amp;t=&amp;z=17&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"><a href="https://www.gps.ie/">gps systems</a></iframe></div>
+                            <div className="w-full"><iframe title="Ubicación de Envases MP en Google Maps" width="100%" height="300" frameBorder="0" scrolling="no" marginHeight="0" marginWidth="0" src="https://maps.google.com/maps?width=100%25&amp;height=300&amp;hl=en&amp;q=Portugal%201221%20Santaigo+(Envases%20MP)&amp;t=&amp;z=17&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"><a href="https://www.gps.ie/">gps systems</a></iframe></div>
                         </div>
                     </div>
                 </div>

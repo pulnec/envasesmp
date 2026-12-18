@@ -14,17 +14,6 @@ const Certificate = () => {
         setErrors(false)
     }
 
-    const clearInput = () => {
-        setID('')
-        setName('')
-    }
-
-    const reset = () => {
-        clearInput();
-        setErrors(false);
-        setCertificate(null);
-    }
-
     const sendEmail = (e) => {
         e.preventDefault();
 

@@ -12,7 +12,7 @@ const Metodologie = () => {
             </div>
             <div className="grid grid-cols-1 place-items-center xl:grid-cols-4 gap-9 px-4 py-3">
                 {productsData.map((product) => {
-                    return <Product data={product}/>
+                    return <Product key={product.id} data={product}/>
                 })}
             </div>
         </div>

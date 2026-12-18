@@ -14,12 +14,7 @@ const Contact = () => {
     const [email, setEmail] = useState('')
     const [phone, setPhone] = useState('')
     const [message, setMessage] = useState('')
-    const [errors, setErrors] = useState([])
 
-
-    const clearErrors = () => {
-        setErrors([])
-    }
 
     const clearInput = () => {
         setFirstName('')
@@ -71,10 +66,6 @@ const Contact = () => {
                     'Okay',
                 );
             }
-            if(response.data.errors !== null) {
-                setErrors(response.data.errors)
-            }
-            
         });
     }
     return (

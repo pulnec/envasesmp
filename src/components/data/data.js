@@ -640,7 +640,7 @@ const productsData = [
         categoryId: 4,
     },
     {
-        id: 81,
+        id: 166,
         title: "Bandeja tartaleta",
         description: "Bolsa c1, c2, c3, c4 de 1000 y 500 unidades",
         img: "pro-81.png",
